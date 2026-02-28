@@ -186,7 +186,7 @@ export default function App() {
             <div className="w-16 h-12 flex items-center justify-center group-hover:scale-105 transition-transform">
               {/* REMPLACEZ LE LIEN CI-DESSOUS PAR LE LIEN GOOGLE DRIVE DE VOTRE LOGO */}
               <img 
-                src="VOTRE_LIEN_IMAGE_ICI" 
+                src="/logo.png" 
                 alt="Logo Cabinet Ahlam" 
                 className="w-full h-full object-contain mix-blend-multiply"
               />
@@ -322,7 +322,7 @@ export default function App() {
             <div className="order-2 lg:order-1 relative flex justify-center">
                <div className="w-[300px] h-[350px] lg:w-[400px] lg:h-[450px] bg-[#EBF2FA] rounded-[3rem] transform -rotate-3 relative p-4 border-4 border-white shadow-xl flex items-center justify-center overflow-hidden">
                  <img 
-                    src="https://drive.google.com/uc?export=view&id=1J3FpBSoolYiJ9SNMLuRMR4hLNxdVKuaf" 
+                    src="/ahlam.png" 
                     alt="Ahlam Raissouni - Orthophoniste diplômée" 
                     className="w-full h-full object-contain"
                  />
